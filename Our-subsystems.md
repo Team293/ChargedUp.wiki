@@ -32,6 +32,7 @@
    * Two counterrotating shafts that pick up the game piece
 ### Code
   * Pneumatics deployment
+      * To deploy and retract
   * Control for one motor (falcon)
       * Rotates a belt 
 

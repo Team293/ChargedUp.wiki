@@ -24,14 +24,16 @@
    * 
 ### Code
    * Control for two motors 
+      * Both are for pulling on strings
 
 ## Overhead Intake
 ### Mechanical
    * Indexing system
-   * 
+   * Two counterrotating shafts that pick up the game piece
 ### Code
   * Pneumatics deployment
   * Control for one motor (falcon)
+      * Rotates a belt 
 
 ## Telescoping Arm
 ### Mechanical

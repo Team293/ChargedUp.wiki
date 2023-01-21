@@ -1,7 +1,7 @@
 ## Grippy Gravity Claw
 ### Mechanical
    * Uses rack and pinion to actuate scissor joint
-   * Claw ends are on bearings that allow game pieces to align themselves through the use of gravity
+   * Claw ends are on bearings that allow game pieces to align through gravity
    * Link to [GGC showcase slideshow](https://docs.google.com/presentation/d/1hZce313ZE7bGcfuL75GhJc0Wxctu6wpuIJkv6WyHls0/edit): 
       * This will be updated as the design evolves
 ### Code

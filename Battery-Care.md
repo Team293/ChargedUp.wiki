@@ -1,5 +1,5 @@
 ## Battery Info
-* Light acid batteries
+* Lead acid batteries
 * AGM batteries
 
 ## Care Instructions & Guidelines

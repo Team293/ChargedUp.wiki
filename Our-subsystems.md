@@ -21,10 +21,10 @@
 
 ## Cone Fishhook Pickup
 ### Mechanical
-   * 
+   * A fishhook that allows cones to hang on it
+   * A motor attached to the fishhook that allows it to rotate in order to drop or hold a cone
 ### Code
-   * Control for two motors 
-      * Both are for pulling on strings
+   * A single motor that rotates the hook
 
 ## Overhead Intake
 ### Mechanical
@@ -44,4 +44,5 @@
 ### Code
    * Control for two motors
       * One for rotating
-      * One for extending 
+      * One for extending
+

@@ -31,11 +31,18 @@
    * Intake and Index system
       * Intakes the game piece and indexes it for manipulation
    * Two counterrotating shafts that pick up the game piece
+###Electronics
+   * Connected motor to Power Distribution Panel
+   * Set the CAN_ID to 5
 ### Code
   * Pneumatics deployment
       * To deploy and retract
   * Control for one motor (falcon)
-      * Rotates a belt 
+      * Rotates a belt
+      * Repurposed launcher code from Rapid React
+      * Created a command for the motor to spin
+      * We assigned the command to the Y button on the Xbox controller
+      * Tested code successfully
 
 ## Telescoping Arm
 ### Mechanical

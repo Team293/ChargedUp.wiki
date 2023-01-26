@@ -31,7 +31,7 @@
    * Intake and Index system
       * Intakes the game piece and indexes it for manipulation
    * Two counterrotating shafts that pick up the game piece
-###Electronics
+### Electronics
    * Connected motor to Power Distribution Panel
    * Set the CAN_ID to 5
 ### Code

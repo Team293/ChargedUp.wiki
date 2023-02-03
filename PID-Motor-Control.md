@@ -1,4 +1,3 @@
-# PID Motor Control
 PID stands for Proportional Integral Derivative and it is a control algorithm commonly used in control systems, such as motor control. The goal of PID control is to regulate the error between a desired output and the actual output of the system. In this case, PID is controlling voltage applied to a motor. The algorithm works by continuously calculating and adjusting the three components of the PID control loop: Proportional, Integral, and Derivative. These three components determine the corrective action applied to the system in response to the error, which in turn drives the actual output towards the desired output.
 
 A good PID should reach the target value as quickly as possible, with as little overshooting and oscillation (wiggling) as possible. PID is necessary because motors cannot be perfectly accurate all the time, and the PID algorithm accounts for this error.

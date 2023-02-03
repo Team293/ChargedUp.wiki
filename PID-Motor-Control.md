@@ -12,12 +12,13 @@ The Proportional gain multiplies the current error (which is the difference betw
 ### Integral
 The Integral gain multiplies the total change in error by a constant value (kI). This I gain is then added to change the current value to the target value. The integral gain should not be used unless absolutely necessary, according to WPILib documentation. They say that: "very often, problems that can be solved with an integrator can be better solved through use of a more-accurate [feedforward](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/controllers/feedforward.html#feedforward-control-in-wpilib)."
 
-The **feedforward** is what the computer (whatever is controlling the motor) believes the motor is. The feedforward parameters are just values that let the computer predict motor movements more accurately and compensate for them. Feedforward can be used to counteract constants like gravity if it is tuned correctly. This is because mechanisms like arms have constant values affecting them, which normall throw off PID tuning.
-
 ### Derivative
 The Derivative gain multiplies the change in error by a constant value (kD). Simply put, when the change in error between the current moment and previous moment is large, the D gain will be larger. As the line flattens out as it reaches closer to the target value, the D gain will become smaller. The idea is that when the error value is far away from the target value, it will try to move faster towards it. When the target value is close, we move less and less until we reach it.
 
 **A good rule of thumb is to keep the Derivative around 10x larger than the Proportional.**
+
+### Feedforward
+The feedforward is what the computer (whatever is controlling the motor) believes the motor is. The feedforward parameters are just values that let the computer predict motor movements more accurately and compensate for them. Feedforward can be used to counteract constants like gravity if it is tuned correctly. This is because mechanisms like arms have constant values affecting them, which normall throw off PID tuning.
 
 ***
 

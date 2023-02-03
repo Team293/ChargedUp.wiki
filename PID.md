@@ -1,7 +1,7 @@
 # PID Motor Control
 PID stands for Proportional Integral Derivative and it is a control algorithm commonly used in control systems, such as motor control. The goal of PID control is to regulate the error between a desired output and the actual output of the system. In this case, PID is controlling voltage applied to a motor. The algorithm works by continuously calculating and adjusting the three components of the PID control loop: Proportional, Integral, and Derivative. These three components determine the corrective action applied to the system in response to the error, which in turn drives the actual output towards the desired output.
 
-A good PID should reach the target value as quickly as possible, with as little overshooting as possible.
+A good PID should reach the target value as quickly as possible, with as little overshooting and oscillation (wiggling) as possible. PID is necessary because motors cannot be perfectly accurate all the time, and the PID algorithm accounts for this error.
 
 ![PID](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/PID_varyingP.jpg/320px-PID_varyingP.jpg)
 
@@ -19,8 +19,11 @@ The **feedforward** is what the computer (whatever is controlling the motor) bel
 The Derivative gain multiplies the change in error by a constant value (kD). Simply put, when the change in error between the current moment and previous moment is large, the D gain will be larger. As the line flattens out as it reaches closer to the target value, the D gain will become smaller. The idea is that when the error value is far away from the target value, it will try to move faster towards it. When the target value is close, we move less and less until we reach it.
 
 **A good rule of thumb is to keep the Derivative around 10x larger than the Proportional.**
-![PID](https://www.smlease.com/wp-content/uploads/2019/09/PID-Controlller-Response.png)
+
 ***
+
+![PID](https://www.smlease.com/wp-content/uploads/2019/09/PID-Controlller-Response.png)
+
 PID control is used to control motors or other devices, with three gains (Proportional, Integral, Derivative) contributing to reach the target value. Proportional (kP) adjusts speed but can overshoot, Integral (kI) adds up error but should be used sparingly, and Derivative (kD) adjusts speed based on change in error, and is recommended to be around 10x larger than Proportional (kP).
 
 ### Sources

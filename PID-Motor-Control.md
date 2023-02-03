@@ -25,6 +25,8 @@ The Derivative gain multiplies the change in error by a constant value (kD). Sim
 
 ![PID](https://www.smlease.com/wp-content/uploads/2019/09/PID-Controlller-Response.png)
 
+_(PID graph of temperature)_
+
 PID control is used to control motors or other devices, with three gains (Proportional, Integral, Derivative) contributing to reach the target value. Proportional (kP) adjusts speed but can overshoot, Integral (kI) adds up error but should be used sparingly, and Derivative (kD) adjusts speed based on change in error, and is recommended to be around 10x larger than Proportional (kP).
 
 ### Sources

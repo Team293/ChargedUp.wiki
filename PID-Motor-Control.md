@@ -18,7 +18,7 @@ The Derivative gain multiplies the change in error by a constant value (kD). Sim
 **A good rule of thumb is to keep the Derivative around 10x larger than the Proportional.**
 
 ### Feedforward
-The feedforward is what the computer (whatever is controlling the motor) believes the motor is. The feedforward parameters are just values that let the computer predict motor movements more accurately and compensate for them. Feedforward can be used to counteract constants like gravity if it is tuned correctly. This is because mechanisms like arms have constant values affecting them, which normall throw off PID tuning.
+The feedforward is what the computer (whatever is controlling the motor) believes the motor is. The feedforward parameters are just values that let the computer predict motor movements more accurately and compensate for them. Feedforward can be used to counteract constants like gravity if it is tuned correctly. This is because mechanisms like arms have constant values affecting them, which normally throw off PID tuning.
 
 ***
 

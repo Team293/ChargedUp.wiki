@@ -50,5 +50,9 @@
    * Rotates
 ### Code
    * Control for two motors
-      * One for rotating
-      * One for extending
+      * One for rotating (left joystick)
+      * One for extending (right joystick)
+   * Pivot is between 0 degrees (straight down) and 110 degrees (away from the robot)
+      * There are limit switches
+   * Upon startup, arm will always slowly rotate to bottom limit and then set encoder units to zero
+   * **Extension motor is incomplete**

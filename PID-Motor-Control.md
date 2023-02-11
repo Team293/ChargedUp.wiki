@@ -13,7 +13,7 @@ The Proportional gain multiplies the current error (which is the difference betw
 The Integral gain multiplies the total change in error by a constant value (kI). This I gain is then added to change the current value to the target value. The integral gain should not be used unless absolutely necessary, according to WPILib documentation. They say that: "very often, problems that can be solved with an integrator can be better solved through use of a more-accurate [feedforward](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/controllers/feedforward.html#feedforward-control-in-wpilib)."
 
 ### Derivative
-The Derivative gain multiplies the change in error by a constant value (kD). Simply put, when the change in error between the current moment and previous moment is large, the D gain will be larger. As the line flattens out as it reaches closer to the target value, the D gain will become smaller. The idea is that when the error value is far away from the target value, it will try to move faster towards it. When the target value is close, we move less and less until we reach it.
+The Derivative gain multiplies the change in error by a constant value (kD). Simply put, when the change in error between the current moment and previous moment is large, the D gain will be larger. As the line flattens out as it reaches closer to the target value, the D gain will become smaller. The idea is that when the error value is far away from the target value, it will try to move faster towards it. When the target value is close, we move less and less until we reach it. Derivative helps eliminate oscillations caused by tuning the Proportional gain.
 
 **A good rule of thumb is to keep the Derivative around 10x larger than the Proportional.**
 
